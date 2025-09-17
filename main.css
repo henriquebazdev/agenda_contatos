@@ -1,0 +1,166 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Roboto', 'Open Sans', sans-serif;
+    background-color: #edeeef;
+}
+
+.container {
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #273852;
+    text-align: center;
+    padding: 24px;
+    font-size: 24px;
+    color: #edebeb;
+    margin-bottom: 48px;
+}
+
+section {
+    background-color: #fff;
+    width: 45%;
+    border-radius: 10px;
+    max-height: 300px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-around;
+}
+
+#adicionar-contato h2 {
+    width: 100%;
+    background-color: #bdcbcf;
+    text-align: center;
+    color: #273852;
+    padding: 14px;
+    font-size: 24px;
+    margin-bottom: 16px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+#adicionar-contato div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#adicionar-contato input {
+    padding: 8px;
+    width: 80%;
+    font-size: 16px;
+    margin-bottom: 8px;
+    outline-color: #273852;
+}
+
+#adicionar-contato img {
+    cursor: pointer;
+    height: 52px;
+}
+
+#adicionar-contato button {
+    width: 40%;
+    padding: 8px;
+    font-size: 20px;
+    margin-bottom: 16px;
+    color: #fff;
+    background-color: #5b97a3;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#adicionar-contato button:hover {
+    background-color: #58a0af;
+}
+
+#lista-contatos {
+    display: flex;
+    flex-direction: column;
+    height: 300px; 
+}
+
+#lista-contatos table {
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#lista-contatos thead {
+    display: table;
+    width: 100%;
+    table-layout: fixed; 
+}
+
+#lista-contatos tbody {
+    display: block;
+    max-height: 200px;
+    overflow-y: auto;
+    width: 100%;
+}
+
+#lista-contatos tbody tr {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+#lista-contatos tbody td {
+    font-size: 17px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+#lista-contatos tbody td img {
+    height: 40px;
+    cursor: pointer;
+    margin-right: 4px;
+}
+
+#lista-contatos thead th {
+    background-color: #bdcbcf;
+    color: #273852;
+    padding: 14px;
+    font-size: 24px;
+}
+
+#lista-contatos .rodape-contatos {
+    margin-top: auto; 
+    background-color: #58a0af;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+#mensagem-inicial td {
+    padding: 16px;
+    border-bottom: none !important;
+    font-style: italic;
+}
+
+.erro-mensagem {
+    display: none;
+    width: 90%;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 16px;
+    color: #fff;
+    background-color: red;
+}
+
+.erro-input {
+    outline: 1px solid red !important;
+    border: 1px solid red !important;
+}

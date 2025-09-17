@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contatos</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Agenda de Contatos</h1>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="content">
+                <section id="adicionar-contato">
+                    <h2>Adicionar Contato</h2>
+                    <form>
+                        <div>
+                            <label for="nome-contato"><img src="./images/logo-usuario.png" alt="Logo de usuário"></label>
+                            <input id="nome-contato" type="text" placeholder="Nome" required>
+                        </div>
+                        <div>
+                            <label for="telefone-contato"><img src="./images/logo-telefone.png" alt="Logo de telefone"></label>
+                            <input id="telefone-contato" type="tel" placeholder="Telefone" required>
+                        </div>
+                        <div>
+                            <p><p class="erro-mensagem">Telefone inválido. Use o formato (XX) XXXXX-XXXX ou (XX) XXXX-XXXX</p></p>
+                        </div>
+                        <div>
+                            <button type="submit">+ Adicionar</button>
+                        </div>
+                    </form>
+                </section>
+                <section id="lista-contatos">
+                    <table cellspacing="0">
+                        <thead>
+                            <tr>
+                                <th style="border-top-left-radius: 10px;">Nome</th>
+                                <th>Telefone</th>
+                                <th style=" border-top-right-radius: 10px;"></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="display: none;">
+                                <td>Nome</td>
+                                <td>(DDD) XXXX-XXXX</td>
+                                <td>
+                                    <img src="./images/logo-editar.png" alt="Logo de editar">
+                                    <img src="./images/logo-remover.png" alt="Logo de remover">
+                                </td>
+                            </tr>
+                            <tr id="mensagem-inicial">
+                                <td>Ainda não há contatos existentes!</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="rodape-contatos"><b>Número de contatos:</b> <span>0</span></p>
+                </section>
+            </div>
+        </div>
+        <script src="main.js"></script>
+    </main>
+</body>
+</html>
